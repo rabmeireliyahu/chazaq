@@ -1553,5 +1553,14 @@
       <itunes:duration>00:33:27</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Charlie Harary ｜ Igniting the Sparks of Chanukah ｜ CHAZAQ</title>
+      <description>Charlie Harary ｜ Igniting the Sparks of Chanukah ｜ CHAZAQ</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/chazaq-org-shiurim/Charlie%20Harary%20%EF%BD%9C%20Igniting%20the%20Sparks%20of%20Chanukah%20%EF%BD%9C%20CHAZAQ.mp3" length="46117172" type="audio/mpeg"/>
+      <guid isPermaLink="false">Charlie Harary ｜ Igniting the Sparks of Chanukah ｜ CHAZAQ.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 19:34:45 -0000</pubDate>
+      <itunes:duration>01:06:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
