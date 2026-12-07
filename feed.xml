@@ -1562,5 +1562,14 @@
       <itunes:duration>01:06:57</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Gitty Hecht ｜ Chanukah ｜ Made for Miracles</title>
+      <description>Gitty Hecht ｜ Chanukah ｜ Made for Miracles</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/chazaq-org-shiurim/Gitty%20Hecht%20%EF%BD%9C%20Chanukah%20%EF%BD%9C%20Made%20for%20Miracles.mp3" length="32512772" type="audio/mpeg"/>
+      <guid isPermaLink="false">Gitty Hecht ｜ Chanukah ｜ Made for Miracles.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 11:12:33 -0000</pubDate>
+      <itunes:duration>00:57:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
