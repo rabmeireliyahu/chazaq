@@ -1571,5 +1571,14 @@
       <itunes:duration>00:57:54</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>CHAZAQ's Torah Talks #228 Rabbi Nachum Scheiner - The Secret of Chanukah</title>
+      <description>CHAZAQ's Torah Talks #228 Rabbi Nachum Scheiner - The Secret of Chanukah</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/chazaq-org-shiurim/CHAZAQ%27s%20Torah%20Talks%20%23228%20Rabbi%20Nachum%20Scheiner%20-%20The%20Secret%20of%20Chanukah.mp3" length="28053260" type="audio/mpeg"/>
+      <guid isPermaLink="false">CHAZAQ's Torah Talks #228 Rabbi Nachum Scheiner - The Secret of Chanukah.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 03:25:40 -0000</pubDate>
+      <itunes:duration>00:38:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
