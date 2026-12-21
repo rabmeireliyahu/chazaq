@@ -1598,5 +1598,23 @@
       <itunes:duration>00:47:55</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Chazaq on the Parsha： Vayechi - Rav Ilan Meirov</title>
+      <description>Chazaq on the Parsha： Vayechi - Rav Ilan Meirov</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/chazaq-org-shiurim/Chazaq%20on%20the%20Parsha%EF%BC%9A%20Vayechi%20-%20Rav%20Ilan%20Meirov.mp3" length="4408327" type="audio/mpeg"/>
+      <guid isPermaLink="false">Chazaq on the Parsha： Vayechi - Rav Ilan Meirov.mp3</guid>
+      <pubDate>Mon, 21 Dec 2026 00:42:36 -0000</pubDate>
+      <itunes:duration>00:04:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rabbi Yitzchok Bistritsky - Vayechi： Finding Joy in Challenging Times</title>
+      <description>Rabbi Yitzchok Bistritsky - Vayechi： Finding Joy in Challenging Times</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/chazaq-org-shiurim/Rabbi%20Yitzchok%20Bistritsky%20-%20Vayechi%EF%BC%9A%20Finding%20Joy%20in%20Challenging%20Times.mp3" length="15945027" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rabbi Yitzchok Bistritsky - Vayechi： Finding Joy in Challenging Times.mp3</guid>
+      <pubDate>Mon, 21 Dec 2026 00:42:54 -0000</pubDate>
+      <itunes:duration>00:16:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
